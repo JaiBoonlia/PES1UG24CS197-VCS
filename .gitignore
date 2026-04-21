@@ -1,0 +1,17 @@
+# Compiled binaries
+pes
+test_objects
+test_tree
+
+# Object files
+*.o
+
+# PES runtime data
+.pes/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
